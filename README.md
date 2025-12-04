@@ -1,0 +1,1 @@
+osdetxt1
